@@ -1,121 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Great Evolution — Erasmus Mundial</title>
-  <link rel="stylesheet" href="../style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Great Evolution Game — Erasmus Mundial</title>
+  <meta name="description" content="A free browser game from Erasmus Mundial that turns four billion years of evolution into something you can play through, one decision at a time.">
+  <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <header id="navbar">
-    <div class="nav-inner">
-      <a href="../index.html" class="logo">Erasmus<span>Mundial</span></a>
-      <nav>
-        <a href="../index.html">Home</a>
-        <a href="../livinglanguages/index.html">Living Languages</a>
-        <a href="../evolution/index.html" class="active">The Great Evolution</a>
-      </nav>
-      <button class="burger" id="burger">
-        <span></span><span></span><span></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="wordmark">Erasmus Mundial</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
       </button>
-    </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="../index.html">Home</a>
-      <a href="../livinglanguages/index.html">Living Languages</a>
-      <a href="../evolution/index.html">The Great Evolution</a>
+
+      <nav class="primary-nav" id="primaryNav">
+        <a href="../index.html">Home</a>
+        <a href="../livinglanguages/index.html">Institute for Living Languages</a>
+        <a href="index.html" class="is-active">The Great Evolution Game</a>
+      </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero hero-small">
-    <div class="hero-inner">
-      <p class="eyebrow">Discover</p>
-      <h1>The Great<br />Evolution Game</h1>
-      <p class="hero-sub">An interactive educational experience exploring the science of human evolution — from our earliest ancestors to the modern world.</p>
-      <a href="#play" class="btn-primary">Start Playing →</a>
-    </div>
-  </section>
+  <main id="main">
 
-  <!-- INTRO -->
-  <section class="about">
-    <div class="container">
-      <p class="eyebrow">About The Game</p>
-      <h2>Learn Evolution Through Play</h2>
-      <p>The Great Evolution Game is an interactive educational platform designed to make the science of human evolution accessible, engaging, and fun for students and curious minds of all ages. Journey through millions of years of human history in an immersive game experience.</p>
-    </div>
-  </section>
+    <section class="hero container">
+      <p class="seal">The Great Evolution Game</p>
+      <h1>Four billion years, one decision at a time.</h1>
+      <p class="hero-lede">
+        A free browser game that turns deep time into something you can
+        actually play through — from the first cell to the rise of complex
+        life — without an account, a download, or a single ad.
+      </p>
+    </section>
 
-  <!-- FEATURES -->
-  <section class="cards">
-    <div class="container">
-      <div class="card">
-        <div class="card-icon">🦴</div>
-        <h3>Fossil Discovery</h3>
-        <p>Unearth fossils from key evolutionary periods and piece together the story of human origins through interactive archaeology.</p>
-        <a href="#play" class="card-link">Play Now →</a>
-      </div>
-      <div class="card">
-        <div class="card-icon">🧠</div>
-        <h3>Brain Evolution</h3>
-        <p>Explore how the human brain evolved over millions of years and what makes our cognitive abilities uniquely powerful.</p>
-        <a href="#play" class="card-link">Play Now →</a>
-      </div>
-      <div class="card">
-        <div class="card-icon">🌱</div>
-        <h3>Adaptation Challenges</h3>
-        <p>Face real evolutionary challenges and make decisions that shaped the survival of early humans across different environments.</p>
-        <a href="#play" class="card-link">Play Now →</a>
-      </div>
-    </div>
-  </section>
+    <section class="section container">
+      <div class="section-rule"></div>
+      <h2>How it works</h2>
 
-  <!-- STATS -->
-  <section class="stats">
-    <div class="container stats-grid">
-      <div class="stat-item">
-        <span class="stat-number">3.5M+</span>
-        <span class="stat-label">Years of History</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">50+</span>
-        <span class="stat-label">Game Levels</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">100+</span>
-        <span class="stat-label">Fossil Records</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">25K+</span>
-        <span class="stat-label">Players Worldwide</span>
-      </div>
-    </div>
-  </section>
+      <div class="card-grid">
+        <article class="card">
+          <p class="card-meta">Stage one</p>
+          <h3>Start as a single cell</h3>
+          <p>
+            Every game begins the same way life did — as a single cell
+            trying not to die in a world with no rules yet.
+          </p>
+        </article>
 
-  <!-- PLAY -->
-  <section class="contact" id="play">
-    <div class="container">
-      <p class="eyebrow">Ready to Play?</p>
-      <h2>Start Your Evolution Journey</h2>
-      <p>Join thousands of players worldwide and discover the fascinating story of human evolution through interactive gameplay.</p>
-      <a href="mailto:evolution@erasmusmundial.com" class="btn-primary">Get Early Access</a>
-    </div>
-  </section>
+        <article class="card">
+          <p class="card-meta">Stage two</p>
+          <h3>Make trade-offs, not choices</h3>
+          <p>
+            Every adaptation costs something. Grow a shell, lose your
+            speed. Grow a brain, spend more energy. The game scores you
+            on trade-offs, not "right" answers.
+          </p>
+        </article>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <p class="footer-logo">Erasmus<span>Mundial</span></p>
+        <article class="card">
+          <p class="card-meta">Stage three</p>
+          <h3>Watch four billion years compress</h3>
+          <p>
+            A single playthrough takes about fifteen minutes and ends
+            wherever your lineage actually ends — extinction is a valid,
+            and common, ending.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container mission">
+      <div class="section-rule"></div>
+      <h2>Why a game</h2>
+      <p>
+        Evolution is usually taught as a sequence of facts to memorize:
+        random mutation, natural selection, repeat. The Great Evolution
+        Game tries to make the logic of it felt rather than recited —
+        that survival is a constraint, not a goal, and most lineages
+        that ever existed are not still here.
+      </p>
+      <p>
+        It's built the same way every Erasmus Mundial project is: free,
+        ad-free, and small enough that it can keep working for a long
+        time without anyone maintaining it.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Erasmus Mundial</p>
+        <p class="footer-tagline">Public projects for language and life on Earth.</p>
+      </div>
+
       <nav class="footer-nav">
         <a href="../index.html">Home</a>
-        <a href="../livinglanguages/index.html">Living Languages</a>
-        <a href="../evolution/index.html">The Great Evolution</a>
+        <a href="../livinglanguages/index.html">Institute for Living Languages</a>
+        <a href="index.html">The Great Evolution Game</a>
       </nav>
-      <p class="footer-copy">© 2024 Erasmus Mundial. All rights reserved.</p>
+
+      <p class="footer-copy">© 2026 Erasmus Mundial. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="../script.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

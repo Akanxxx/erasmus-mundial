@@ -1,102 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Erasmus Mundial</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erasmus Mundial — Global projects for language and life on Earth</title>
+  <meta name="description" content="Erasmus Mundial runs two public initiatives: the Institute for Living Languages, which documents endangered languages, and The Great Evolution Game, a free game about the history of life.">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <header id="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="logo">Erasmus<span>Mundial</span></a>
-      <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="livinglanguages/index.html">Living Languages</a>
-        <a href="evolution/index.html">The Great Evolution</a>
-      </nav>
-      <button class="burger" id="burger">
-        <span></span><span></span><span></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark">Erasmus Mundial</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
       </button>
-    </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="index.html">Home</a>
-      <a href="livinglanguages/index.html">Living Languages</a>
-      <a href="evolution/index.html">The Great Evolution</a>
+
+      <nav class="primary-nav" id="primaryNav">
+        <a href="index.html" class="is-active">Home</a>
+        <a href="livinglanguages/index.html">Institute for Living Languages</a>
+        <a href="evolution/index.html">The Great Evolution Game</a>
+      </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-inner">
-      <p class="eyebrow">Welcome to Erasmus Mundial</p>
-      <h1>Connecting Cultures,<br />Shaping the Future.</h1>
-      <p class="hero-sub">A global platform dedicated to language, evolution, and the power of human connection across borders.</p>
-      <div class="hero-actions">
-        <a href="livinglanguages/index.html" class="btn-primary">Explore Living Languages</a>
-        <a href="evolution/index.html" class="btn-ghost">The Great Evolution →</a>
-      </div>
-    </div>
-  </section>
+  <main id="main">
 
-  <!-- ABOUT -->
-  <section class="about">
-    <div class="container">
-      <p class="eyebrow">Who We Are</p>
-      <h2>A Global Academic Brand</h2>
-      <p>Erasmus Mundial is an academic and cultural initiative dedicated to celebrating the diversity of human language and the science of evolution. We bring together scholars, students, and curious minds from around the world.</p>
-    </div>
-  </section>
+    <section class="hero container">
+      <p class="seal">Erasmus Mundial</p>
+      <h1>Knowledge has no borders.</h1>
+      <p class="hero-lede">
+        We build small, focused public projects that protect endangered languages
+        and make the story of life on Earth easy to understand — for anyone,
+        anywhere, for free.
+      </p>
+    </section>
 
-  <!-- CARDS -->
-  <section class="cards">
-    <div class="container">
-      <div class="card">
-        <div class="card-icon">🌍</div>
-        <h3>Living Languages</h3>
-        <p>Explore the Institute for Living Languages — a hub for linguistic research, preservation, and celebration of the world's languages.</p>
-        <a href="livinglanguages/index.html" class="card-link">Learn More →</a>
-      </div>
-      <div class="card">
-        <div class="card-icon">🧬</div>
-        <h3>The Great Evolution</h3>
-        <p>Discover The Great Evolution Game — an interactive educational experience exploring the science of human evolution.</p>
-        <a href="evolution/index.html" class="card-link">Learn More →</a>
-      </div>
-      <div class="card">
-        <div class="card-icon">🤝</div>
-        <h3>Global Community</h3>
-        <p>Join a worldwide network of academics, educators, and learners united by curiosity and a passion for knowledge.</p>
-        <a href="#contact" class="card-link">Join Us →</a>
-      </div>
-    </div>
-  </section>
+    <section class="section container">
+      <div class="section-rule"></div>
+      <h2>Our initiatives</h2>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <p class="eyebrow">Get In Touch</p>
-      <h2>Contact Us</h2>
-      <p>Have questions or want to collaborate? Reach out to the Erasmus Mundial team.</p>
-      <a href="mailto:hello@erasmusmundial.com" class="btn-primary">Send us an Email</a>
-    </div>
-  </section>
+      <div class="card-grid">
+        <article class="card">
+          <p class="card-meta">Language preservation</p>
+          <h3>Institute for Living Languages</h3>
+          <p>
+            A language disappears roughly every two weeks. The Institute
+            documents endangered languages and supports the communities
+            working to keep them spoken.
+          </p>
+          <a class="btn btn--outline" href="livinglanguages/index.html">
+            Visit the Institute →
+          </a>
+        </article>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <p class="footer-logo">Erasmus<span>Mundial</span></p>
+        <article class="card">
+          <p class="card-meta">Public science</p>
+          <h3>The Great Evolution Game</h3>
+          <p>
+            A free, browser-based game that turns four billion years of
+            evolution into a story you can play through, one decision
+            at a time.
+          </p>
+          <a class="btn btn--outline" href="evolution/index.html">
+            Play &amp; learn →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container mission">
+      <div class="section-rule"></div>
+      <h2>Why Erasmus Mundial</h2>
+      <p>
+        We believe the world's knowledge belongs to the world. Rather than
+        build one large platform, Erasmus Mundial designs small, durable
+        projects — each built to do one thing clearly, and to keep doing it
+        for a long time.
+      </p>
+      <p>
+        Every initiative we run is free to use, built without trackers or
+        paywalls, and designed to work as well on a slow connection in a
+        rural classroom as it does anywhere else.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Erasmus Mundial</p>
+        <p class="footer-tagline">Public projects for language and life on Earth.</p>
+      </div>
+
       <nav class="footer-nav">
         <a href="index.html">Home</a>
-        <a href="livinglanguages/index.html">Living Languages</a>
-        <a href="evolution/index.html">The Great Evolution</a>
+        <a href="livinglanguages/index.html">Institute for Living Languages</a>
+        <a href="evolution/index.html">The Great Evolution Game</a>
       </nav>
-      <p class="footer-copy">© 2024 Erasmus Mundial. All rights reserved.</p>
+
+      <p class="footer-copy">© 2026 Erasmus Mundial. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
